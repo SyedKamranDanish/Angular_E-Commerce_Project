@@ -1,0 +1,40 @@
+
+<div id="body">
+	<div id="login-box">
+		<div class="left">
+			<img src="../../../assets/LoginImage2.jpg">
+			      
+		</div>
+		
+		<div class="right">
+			<h1>Login In</h1>
+			<form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+			<input formControlName="userEmail" type="email" name="email" placeholder="E-mail" />
+			<div *ngIf="loginForm.get('userEmail')?.touched && loginForm.get('userEmail')?.errors">
+				<div *ngIf="loginForm.get('userEmail')?.errors?.['required']" class="bold-red">
+				  Email is required
+				</div>
+				<div *ngIf="loginForm.get('userEmail')?.errors && loginForm.get('userEmail')?.errors?.['pattern']" class="bold-red">
+				  Invalid email format
+				</div>
+			  </div>
+			<input formControlName="userPassword" type="password" name="password" placeholder="Password" />
+			<div *ngIf="loginForm.get('userPassword')?.touched && loginForm.get('userPassword')?.errors">
+				<div *ngIf="loginForm.get('userPassword')?.errors?.['required']" class="bold-red">
+				  Password is required
+				</div>
+				<div *ngIf="loginForm.get('userPassword')?.errors?.['pattern']" class="bold-red">
+					Invalid Password format
+				</div>
+			</div>
+			<input type="submit" name="signup_submit" value="Log Me In" />
+			  <div class="link" style="margin-bottom: 10%;">
+				  <a routerLink="/register">Create a Account</a>
+			  </div>
+			<div class="fgt-pass">
+				<a routerLink="/password-update">Forgotten Password ?</a> 
+			</div>     
+			</form>
+		</div>
+	  </div>
+</div>

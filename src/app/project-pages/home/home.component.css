@@ -1,0 +1,237 @@
+    
+@media (max-width: 768px) {
+    .carousel-item .banner_text {
+      font-size: 1.5rem; /* Example adjustment for smaller screens */
+    }
+}
+.navbar-expand-lg .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+    justify-content: end;
+}
+
+.main-layout {
+    font-family: 'Arial', sans-serif;
+}
+
+.header_section {
+    background: #333;
+}
+
+.bg-light {
+    background-color: #333 !important;
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: #ffffff;
+  }
+
+.navbar-light .navbar-nav .nav-link {
+    color: #f4f4f5;
+}
+  
+  .navbar-nav .nav-item .nav-link:hover {
+      color: #f12a47;
+    }
+    
+    .banner_section {
+        padding: 30px 0;
+    }
+    
+  .buy_bt, .more_bt {
+    background-color: #f12a47;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+  }
+  
+  .layout_padding {
+      padding: 50px 2px;
+  }
+  
+  .new_text {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .consectetur_text {
+      text-align: center;
+      color: #666;
+      margin-bottom: 40px;
+    }
+    
+    .collection_section .about-img, .collection_section .about-img2 {
+        position: relative;
+        text-align: center;
+    }
+    
+    
+    .new_bt {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background-color: #f12a47;
+        color: #fff;
+        padding: 5px 10px;
+        border: none;
+        border-radius: 5px;
+    }
+    
+    .shoes-img, .shoes-img2, .shoes-img3 {
+        max-width: 100%;
+        height: auto;
+    }
+    
+  .sport_text {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    color: #333;
+  }
+  
+  .dolar_text {
+      font-size: 1.5rem;
+      margin-top: 10px;
+  }
+  
+  .star_icon ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.star_icon ul li {
+    margin: 0 5px;
+}
+  
+.star_icon ul li img {
+    width: 20px;
+    height: auto;
+  }
+  
+  .seemore_bt {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    width: 100%;
+  }
+  
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    margin-left: 90px;
+    max-width: 250px;
+    max-height: 450px;
+    margin-top: 30px;
+}
+
+.card {
+    overflow: hidden;
+  }
+  .card .about-img {
+    position: relative;
+    text-align: center;
+  }
+  .card .shoes-img {
+    width: 100%;
+    overflow: hidden;
+  }
+  .card .shoes-img img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  
+
+.footer_section {
+    background-color: #333;
+    color: #fff;
+    padding: 50px 0;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .footer_section h4 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .footer_section p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .footer_section .contact_info {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer_section .contact_info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .footer_section .contact_info li img {
+    margin-right: 10px;
+  }
+  
+  .footer_section .social_icons {
+    list-style: none;
+    padding: 0;
+    display: flex;
+  }
+  
+  .footer_section .social_icons li {
+    margin-right: 10px;
+  }
+  
+  .footer_bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.875rem;
+  }
+  
+  .banner_section {
+    background-color: #f2f2f2;
+    padding: 60px 0;
+  }
+  .banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+  }
+  .banner_content {
+    text-align: left;
+    padding: 20px;
+  }
+  .banner_text {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  .mens_text {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .lorem_text {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .buy_bt, .more_bt {
+    background-color: #f12a47;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  .shoes_img img {
+    max-width: 100%;
+    height: auto;
+  }

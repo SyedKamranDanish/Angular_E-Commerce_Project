@@ -1,0 +1,56 @@
+
+<section>
+    <div id="login-box">
+      <div class="left">
+        <h1>Sign up</h1>
+        <form [formGroup]="signupForm" (ngSubmit)="onSignUp()">
+          <input formControlName="userName" type="text" name="username" placeholder="Username" required="" />
+          <div *ngIf="signupForm.get('userName')?.touched && signupForm.get('userName')?.errors">
+            <div *ngIf="signupForm.get('userName')?.errors?.['required']" class="bold-red">
+              Name is required
+            </div>
+          </div>
+
+          <input formControlName="userEmail" type="text" name="email" placeholder="Email" [value]="userEmail"/>
+
+
+          <input formControlName="userPhone" type="text" name="email" placeholder="Phone Number" required="" />
+          <div *ngIf="signupForm.get('userPhone')?.touched && signupForm.get('userPhone')?.errors">
+            <div *ngIf="signupForm.get('userPhone')?.errors?.['required']" class="bold-red">
+              Phone Number is required
+            </div>
+            <div *ngIf="signupForm.get('userPhone')?.errors && signupForm.get('userPhone')?.errors?.['pattern']" class="bold-red">
+              Invalid Phone Number format
+            </div>
+          </div>
+
+          <input formControlName="userPassword" type="password" name="password" placeholder="Password" required="" />
+          <div *ngIf="signupForm.get('userPassword')?.touched && signupForm.get('userPassword')?.errors">
+            <div *ngIf="signupForm.get('userPassword')?.errors?.['required']" class="bold-red">
+              Password required
+            </div>
+            <div *ngIf="signupForm.get('userPassword')?.errors && signupForm.get('userPassword')?.errors?.['pattern']" class="bold-red">
+              Invalid Password format
+            </div>
+          </div>
+
+          <input formControlName="userAddress" type="text" placeholder="Address" />
+          <div *ngIf="signupForm.get('userAddress')?.touched && signupForm.get('userAddress')?.errors">
+            <div *ngIf="signupForm.get('userAddress')?.errors?.['required']" class="bold-red">
+              Address is required
+            </div>
+            </div>
+
+          <button type="submit" name="signup_submit">Sign me up</button>
+        </form>
+      </div>
+  
+      <div class="right">
+        <img src="../../../assets/SignUpImage.jpg">
+        <div>
+          <a routerLink="">I am already a member</a>
+        </div>
+      </div>
+    </div>
+</section>
+  
